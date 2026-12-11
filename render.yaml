@@ -11,9 +11,9 @@ services:
         value: 18
       - key: NODE_ENV
         value: production
-      - key: MONGODB_URI
-        sync: false
-      - key: JWT_SECRET
+      - key:mongodb+srv://vamsikrishnap129_db_user:IRtOLDikeEkFDJUR@campus.gpd2dgj.mongodb.net/campusfind?retryWrites=true&w=majority
+        sync: True
+      - key: replace_this_with_a_long_random_secret
         generateValue: true
       - key: JWT_EXPIRES_IN
         value: 7d
